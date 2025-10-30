@@ -1,0 +1,31 @@
+ body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: black; /* dark page background so the white header box stands out */
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      padding: 20px;
+    }
+
+    /* White text box around the title */
+    h1 {
+      background: white;
+      color: black;
+      padding: 12px 20px;
+      border-radius: 6px;
+      display: left;
+      align-items: left;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      margin: 0;
+    }
+
+    /* Make the canvas element visually black */
+    #canvas {
+      background: black;
+      display: block;
+      
+      max-width: 100%;
+      height: auto;
+    }
